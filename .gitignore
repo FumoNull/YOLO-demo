@@ -1,0 +1,9 @@
+.venv/
+.cache/
+__pycache__/
+*.py[cod]
+*.pt
+*.log
+runs/
+gradio_cached_examples/
+.env
